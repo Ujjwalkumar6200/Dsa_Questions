@@ -3,15 +3,16 @@ public:
     int minOperations(vector<string>& logs) {
         int n = logs.size();
         int ans = 0;
+        stack<string>st;
         for(int i =0;i<n;i++){
             
             if(logs[i]=="../") {
-                if(ans>0)ans--;
+                if(!st.empty())st.pop();
             }
             else if(logs[i]=="./") continue;
-            else ans++;
+            else st.push(logs[i]);
         }
-        return ans;
+        return st.size();
     }
 };
 
