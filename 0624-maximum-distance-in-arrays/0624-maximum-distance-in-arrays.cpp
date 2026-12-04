@@ -7,11 +7,8 @@ public:
 
         for(int i = 1; i < arrays.size(); i++) {
             vector<int>& it = arrays[i];
-
-            ans = max(ans, max(
-                abs(it[0] - maxi),
-                abs(it.back() - mini)
-            ));
+            
+            ans = max(ans,max(abs(it[0]-maxi),abs(it.back()-mini)));
 
             mini = min(mini, it[0]);
             maxi = max(maxi, it.back());
