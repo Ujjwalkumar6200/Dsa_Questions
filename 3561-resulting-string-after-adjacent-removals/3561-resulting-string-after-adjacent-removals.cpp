@@ -1,21 +1,16 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st;
+        string result;
 
-        for (char c : s) {
-            if (!st.empty()) {
-                int diff = abs(c - st.back());
-
-                if (diff == 1 || diff == 25) {
-                    st.pop_back();
+        for(char &ch : s){
+            if(!result.empty()){
+                int diff = abs(ch - result.back());
+                if(diff == 1 || diff == 25){
+                    result.pop_back();
                     continue;
                 }
-            }
-
-            st.push_back(c);
-        }
-
-        return st;
+            } result.push_back(ch);
+        } return result;
     }
 };
