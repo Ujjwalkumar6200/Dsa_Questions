@@ -5,14 +5,17 @@ public:
         vector<int>dp(n+1,0);
         
 
-        dp[1] = 1;
-        dp[2] = 2;
+        int prev = 1;
+        int last_prev = 2;
+        int next = 0;
 
         for(int i = 3;i<=n;i++){
-            dp[i] = dp[i-1] + dp[i-2];
+            next = prev + last_prev;
+            prev = last_prev;
+            last_prev = next;
         }
 
-        return dp[n];
+        return next;
 
     }
 };
