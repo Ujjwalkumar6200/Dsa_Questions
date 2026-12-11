@@ -2,18 +2,17 @@ class Solution {
 public:
    int mod = 1e9 + 7;
 
-    int helper(int n,vector<int>& dp){
-        if(n==0) return 1;
-        if(n==1) return 1;
-        if(n==2) return 2;
-
-        if(dp[n]!=-1) return dp[n];
-
-        return dp[n] = (2ll*helper(n-1,dp) + helper(n-3,dp)) % mod;
-    }
-
     int numTilings(int n) {
-        vector<int>dp(n+1,-1);
-        return helper(n,dp);
+        if(n == 1) return 1;
+        if(n == 2) return 2;
+        vector<long long>dp(n+1,-1);
+        dp[0] =1;
+        dp[1] = 1;
+        dp[2] = 2;
+
+        for(int i=3;i<=n;i++){
+            dp[i] = (2ll * dp[i-1] + dp[i-3]) % mod;
+        }
+        return dp[n];
     }
 };
