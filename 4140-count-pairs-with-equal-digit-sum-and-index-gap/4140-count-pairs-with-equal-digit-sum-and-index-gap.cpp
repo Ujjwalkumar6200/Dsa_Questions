@@ -1,6 +1,7 @@
 
 class Solution {
 public:
+
     int digitSum(int n) {
         int sum = 0;
 
@@ -12,24 +13,51 @@ public:
         return sum;
     }
 
+    int binarySearch(vector<int>& inde, int target) {
+
+        int low = 0;
+        int high = inde.size() - 1;
+
+        int ans = inde.size();
+
+        while(low <= high) {
+
+            int mid = low + (high - low) / 2;
+
+            if(inde[mid] >= target) {
+                ans = mid;
+                high = mid - 1;
+            }
+            else {
+                low = mid + 1;
+            }
+        }
+
+        return ans;
+    }
+
     long long countPairs(vector<int>& nums, int d) {
 
-        unordered_map<int, long long> mp;
+        unordered_map<int, vector<int>> mp;
+
+        for(int i = 0; i < nums.size(); i++) {
+            mp[digitSum(nums[i])].push_back(i);
+        }
+
         long long ans = 0;
 
-        for(int j = 0; j < nums.size(); j++) {
+        for(auto& it : mp) {
 
-            int sum = digitSum(nums[j]);
+            auto& inde = it.second;
 
-            int validIndex = j - d;
+            for(int i = 0; i < inde.size(); i++) {
 
-            if(validIndex >= 0) {
-                int previousSum = digitSum(nums[validIndex]);
+                int target = inde[i] + d;
 
-                mp[previousSum]++;
+                int idx = binarySearch(inde, target);
+
+                ans += inde.size() - idx;
             }
-
-            ans += mp[sum];
         }
 
         return ans;
