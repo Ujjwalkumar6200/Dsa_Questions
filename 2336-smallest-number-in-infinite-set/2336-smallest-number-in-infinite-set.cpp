@@ -1,36 +1,27 @@
+
 class SmallestInfiniteSet {
 public:
-
     priority_queue<int, vector<int>, greater<int>> pq;
+    unordered_set<int> st;
+    int next = 1;
 
-    SmallestInfiniteSet() {
-         for(int i =1;i<=1000;i++) pq.push(i);
-    }
-    
+    SmallestInfiniteSet() {}
+
     int popSmallest() {
-        int first = pq.top();
-        pq.pop();
-        return first;
+        if(!pq.empty()) {
+            int first = pq.top();
+            pq.pop();
+            st.erase(first);
+            return first;
+        }
+
+        return next++;
     }
-    
+
     void addBack(int num) {
-        auto temp = pq; 
-        bool found = false;
-
-            while(!temp.empty()) {
-                if(temp.top() == num) {
-                    found = true;
-                    break;
-                }
-                temp.pop();
-            } if(found==false) pq.push(num);
-
-    } 
+        if(num < next && !st.count(num)) {
+            pq.push(num);
+            st.insert(num);
+        }
+    }
 };
-
-/**
- * Your SmallestInfiniteSet object will be instantiated and called as such:
- * SmallestInfiniteSet* obj = new SmallestInfiniteSet();
- * int param_1 = obj->popSmallest();
- * obj->addBack(num);
- */
