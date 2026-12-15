@@ -1,19 +1,16 @@
 class Solution {
 public:
-    int kItemsWithMaximumSum(int numOnes, int numZeros, int numNegOnes, int k) {
-        int ans = 0;
-        while(k--){
-            if(numOnes > 0) {
-                ans++;
-                numOnes--;
+    int kItemsWithMaximumSum(int numOnes, int numZeros,
+                             int numNegOnes, int k) {
 
-            }
-            else if(numZeros > 0){
-                numZeros--;
-             continue;
-            }
-            else ans--;
-        }
-        return ans;
+        int takeOnes = min(k, numOnes);
+        k -= takeOnes;
+
+        int takeZeros = min(k, numZeros);
+        k -= takeZeros;
+
+        int takeNegOnes = min(k, numNegOnes);
+
+        return takeOnes - takeNegOnes;
     }
 };
