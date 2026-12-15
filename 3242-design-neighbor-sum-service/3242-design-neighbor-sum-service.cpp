@@ -1,35 +1,37 @@
-
 class NeighborSum {
 public:
     vector<vector<int>> grid;
+    unordered_map<int, pair<int,int>> mp;
 
     NeighborSum(vector<vector<int>>& grid) {
         this->grid = grid;
-    }
 
-    bool valid(int i, int j, int m, int n) {
-        return (i >= 0 && j >= 0 && i < m && j < n);
+        int n = grid.size();
+        int m = grid[0].size();
+
+        for(int i = 0; i < n; i++) {
+            for(int j = 0; j < m; j++) {
+                mp[grid[i][j]] = {i, j};
+            }
+        }
     }
 
     int adjacentSum(int value) {
+        auto [i, j] = mp[value];
+
         int sum = 0;
+        int n = grid.size();
+        int m = grid[0].size();
 
-        for(int i = 0; i < grid.size(); i++) {
-            for(int j = 0; j < grid[0].size(); j++) {
+        int dx[] = {-1, 1, 0, 0};
+        int dy[] = {0, 0, -1, 1};
 
-                if(grid[i][j] == value) {
-                    if(valid(i-1,j,grid.size(),grid[0].size()))
-                        sum += grid[i-1][j];
+        for(int k = 0; k < 4; k++) {
+            int nr = i + dx[k];
+            int nc = j + dy[k];
 
-                    if(valid(i+1,j,grid.size(),grid[0].size()))
-                        sum += grid[i+1][j];
-
-                    if(valid(i,j-1,grid.size(),grid[0].size()))
-                        sum += grid[i][j-1];
-
-                    if(valid(i,j+1,grid.size(),grid[0].size()))
-                        sum += grid[i][j+1];
-                }
+            if(nr >= 0 && nc >= 0 && nr < n && nc < m) {
+                sum += grid[nr][nc];
             }
         }
 
@@ -37,25 +39,21 @@ public:
     }
 
     int diagonalSum(int value) {
+        auto [i, j] = mp[value];
+
         int sum = 0;
+        int n = grid.size();
+        int m = grid[0].size();
 
-        for(int i = 0; i < grid.size(); i++) {
-            for(int j = 0; j < grid[0].size(); j++) {
+        int dx[] = {-1, -1, 1, 1};
+        int dy[] = {-1, 1, -1, 1};
 
-                if(grid[i][j] == value) {
+        for(int k = 0; k < 4; k++) {
+            int nr = i + dx[k];
+            int nc = j + dy[k];
 
-                    if(valid(i-1,j-1,grid.size(),grid[0].size()))
-                        sum += grid[i-1][j-1];
-
-                    if(valid(i-1,j+1,grid.size(),grid[0].size()))
-                        sum += grid[i-1][j+1];
-
-                    if(valid(i+1,j-1,grid.size(),grid[0].size()))
-                        sum += grid[i+1][j-1];
-
-                    if(valid(i+1,j+1,grid.size(),grid[0].size()))
-                        sum += grid[i+1][j+1];
-                }
+            if(nr >= 0 && nc >= 0 && nr < n && nc < m) {
+                sum += grid[nr][nc];
             }
         }
 
