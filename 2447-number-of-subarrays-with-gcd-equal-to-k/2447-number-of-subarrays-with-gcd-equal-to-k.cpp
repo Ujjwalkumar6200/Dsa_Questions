@@ -1,19 +1,26 @@
 class Solution {
 public:
     int subarrayGCD(vector<int>& nums, int k) {
+
+        unordered_map<int,int> prev;
         int ans = 0;
-        int n = nums.size();
 
-        for(int i = 0; i < n; i++) {
-            int curr = 0;
+        for(int x : nums) {
 
-            for(int j = i; j < n; j++) {
-                curr = gcd(curr, nums[j]);
+            unordered_map<int,int> curr;
 
-                if(curr == k) {
-                    ans++;
-                }
+            curr[x]++;
+
+            for(auto& it : prev) {
+                int g = gcd(it.first, x);
+                curr[g] += it.second;
             }
+
+            if(curr.count(k)) {
+                ans += curr[k];
+            }
+
+            prev = move(curr);
         }
 
         return ans;
