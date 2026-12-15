@@ -5,14 +5,14 @@ public:
         if(root == NULL) return NULL;
 
         if(root->left == NULL && root->right == NULL) {
-            if(root->val < limit) {
-                return NULL;
-            }
-            return root;
+            return (root->val < limit) ? NULL : root;
         }
 
-        root->left = sufficientSubset(root->left, limit - root->val);
-        root->right = sufficientSubset(root->right, limit - root->val);
+        limit -= root->val;
+
+        root->left = sufficientSubset(root->left, limit);
+        root->right = sufficientSubset(root->right, limit);
+
 
         if(root->left == NULL && root->right == NULL) {
             return NULL;
