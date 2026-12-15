@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1140-stone-game-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -757,6 +758,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0904-fruit-into-baskets) |
 | [0996-number-of-squareful-arrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0996-number-of-squareful-arrays) |
 | [1096-brace-expansion-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1096-brace-expansion-ii) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1202-smallest-string-with-swaps](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1331-rank-transform-of-an-array) |
 | [1386-cinema-seat-allocation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1386-cinema-seat-allocation) |
@@ -1036,6 +1038,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0169-majority-element) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1267-count-servers-that-communicate](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1267-count-servers-that-communicate) |
 | [1419-minimum-number-of-frogs-croaking](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1419-minimum-number-of-frogs-croaking) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2225-find-players-with-zero-or-one-losses) |
