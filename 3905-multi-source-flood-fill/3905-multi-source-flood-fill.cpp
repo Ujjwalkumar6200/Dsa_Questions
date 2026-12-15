@@ -6,9 +6,11 @@ public:
         queue<pair<int, int>> q;
 
         for(auto& source: sources) {
-            int r = source[0], c = source[1], color = source[2];
-            grid[r][c] = color;
-            q.push({r, c});
+            int row = source[0];
+            int c = source[1];
+            int color = source[2];
+            grid[row][c] = color;
+            q.push({row, c});
         }
 
         vector<int> drow = {-1, 0, 0, 1};
