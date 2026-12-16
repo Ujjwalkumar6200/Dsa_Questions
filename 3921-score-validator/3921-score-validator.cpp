@@ -7,7 +7,7 @@ public:
         for(int i =0;i<events.size();i++){
             if(events[i]=="NB" || events[i] == "WD") total++;
             else if(events[i] == "W") cnt++;
-            else total+= stoi(events[i]);
+            else total+= events[i][0] - '0';
 
             if(cnt==10) return {total,cnt};
         } return {total,cnt};
