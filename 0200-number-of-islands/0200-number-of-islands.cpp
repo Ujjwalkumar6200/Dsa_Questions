@@ -1,38 +1,48 @@
 class Solution {
- 
- private:
-
- int n;
- int m;
-
- void dfs(int row,int col , const vector<vector<char>>& grid,vector<vector<int>>& visited){
-    int delrow[] = {-1,0,+1,0};
-    int delcol[] = {0,1,0,-1};
-
-    for(int i =0;i<4;i++){
-        int nr = row + delrow[i];
-        int nc = col + delcol[i];
-        if(nr>=0 && nc>=0 && nr<m && nc<n && grid[nr][nc] == '1' && visited[nr][nc]==1){
-            visited[nr][nc] = 0;
-            dfs(nr,nc,grid,visited);
-        }
-    }
- }   
 public:
-    int numIslands(vector<vector<char>>& grid) {
-        m = grid.size();
-        n = grid[0].size();
-        vector<vector<int>> visited(m,vector<int>(n,1));
-        int islands = 0;
 
-        for(int i =0;i<m;i++){
-            for(int j =0;j<n;j++){
-                if(grid[i][j]=='1' && visited[i][j]==1){
-                    visited[i][j]=0;
-                    islands++;
-                    dfs(i,j,grid,visited);
+    void bfs(int row, int col , vector<vector<int>>& vis, vector<vector<char>>& grid){
+            vis[row][col] = 1;
+            queue<pair<int,int>> q;
+            q.push({row,col});
+
+
+        int dx[] = {-1, 1, 0, 0};
+        int dy[] = {0, 0, -1, 1};
+         
+
+            while(!q.empty()){
+                auto it = q.front();
+                q.pop();
+
+                int r = it.first;
+                int c = it.second;
+
+                for(int i =0;i<4;i++){
+                        int newr = r + dx[i];
+                        int newc = c + dy[i];
+                        if(newr >= 0 && newc >= 0 && newr<grid.size() && newc<grid[0].size() && !vis[newr][newc]
+                        && grid[newr][newc]=='1'){
+                            vis[newr][newc] = 1;
+                            q.push({newr,newc});
+                        }
+                } 
+            }
+    }
+
+    int numIslands(vector<vector<char>>& grid) {
+        int n = grid.size();
+        int m = grid[0].size();
+
+        vector<vector<int>> vis(n,vector<int>(m,0));
+        int cnt = 0;
+        for(int i = 0;i<n;i++){
+            for(int j =0;j<m;j++){
+                if(!vis[i][j] && grid[i][j]=='1'){
+                    cnt++;
+                    bfs(i,j,vis,grid);
                 }
             }
-        } return islands;
+        } return cnt;
     }
 };
