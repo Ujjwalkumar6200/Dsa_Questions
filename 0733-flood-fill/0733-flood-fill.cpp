@@ -3,30 +3,32 @@ public:
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
         int n = image.size();
         int m = image[0].size();
-        int original = image[sr][sc];
-        if(original == color)
-            return image;
+
+        int inicolor = image[sr][sc];
+        if(inicolor == color) return image;
+
 
         queue<pair<int,int>> q;
         q.push({sr,sc});
-        image[sr][sc]= color;
-        int dr[]={+1,0,-1,0};
-        int dc[]={0,1,0,-1};
+        image[sr][sc] = color;
+
+        int dx[] = {-1,0,+1,0};
+        int dy[] = {0,+1,0,-1};
 
         while(!q.empty()){
             auto it = q.front();
             q.pop();
-            int r = it.first;
-            int c = it.second;
-            image[r][c]= color;
+
+            int row = it.first;
+            int col = it.second;
 
             for(int i =0;i<4;i++){
-                int newr = r+dr[i];
-                int newc = c+dc[i];
+                int nr = row + dx[i];
+                int nc = col + dy[i];
 
-                if(newr>=0 && newc>=0 && newr<n && newc<m &&  image[newr][newc] == original){
-                   image[newr][newc] == original;
-                   q.push({newr,newc});
+                if(nr>=0 && nc>=0 && nr<n && nc<m && image[nr][nc] == inicolor){
+                    image[nr][nc] = color;
+                     q.push({nr,nc}); 
                 }
             }
         } return image;
