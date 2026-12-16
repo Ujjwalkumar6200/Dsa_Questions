@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3904-smallest-stable-index-ii) |
 | [3905-multi-source-flood-fill](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3905-multi-source-flood-fill) |
+| [3921-score-validator](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3921-score-validator) |
 | [3934-smallest-unique-subarray](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
@@ -698,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3921-score-validator](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3921-score-validator) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
@@ -1096,6 +1098,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3703-remove-k-balanced-substrings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3703-remove-k-balanced-substrings) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3921-score-validator](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3921-score-validator) |
 ## Randomized
 |  |
 | ------- |
