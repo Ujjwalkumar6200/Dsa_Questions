@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Binary Search
 |  |
 | ------- |
@@ -569,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3886-sum-of-sortable-integers) |
 | [3895-count-digit-appearances](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3895-count-digit-appearances) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Memoization
 |  |
 | ------- |
