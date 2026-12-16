@@ -1,60 +1,21 @@
-
 class Solution {
 public:
-    int dx[4] = {-1, -1, 1, 1};
-    int dy[4] = {-1, 1, -1, 1};
-
     int minBishopMoves(vector<int>& source, vector<int>& target) {
+        int sr = source[0], sc = source[1];
+        int tr = target[0], tc = target[1];
 
-        int sr = source[0];
-        int sc = source[1];
-
-        int tr = target[0];
-        int tc = target[1];
-
+        // Same position
         if(sr == tr && sc == tc) return 0;
 
-        queue<pair<pair<int,int>, int>> q;
+        // Bishop cannot change square color
+        if((sr + sc) % 2 != (tr + tc) % 2)
+            return -1;
 
-        // 1-indexed board: use size 9
-        vector<vector<int>> vis(9, vector<int>(9, 0));
+        // Already on the same diagonal
+        if(abs(sr - tr) == abs(sc - tc))
+            return 1;
 
-        q.push({{sr, sc}, 0});
-        vis[sr][sc] = 1;
-
-        while(!q.empty()) {
-
-            auto it = q.front();
-            q.pop();
-
-            int row = it.first.first;
-            int col = it.first.second;
-            int moves = it.second;
-
-            for(int i = 0; i < 4; i++) {
-
-                int nrow = row + dx[i];
-                int ncol = col + dy[i];
-
-                while(nrow >= 1 && nrow <= 8 &&
-                      ncol >= 1 && ncol <= 8) {
-
-                    if(!vis[nrow][ncol]) {
-
-                        if(nrow == tr && ncol == tc)
-                            return moves + 1;
-
-                        vis[nrow][ncol] = 1;
-
-                        q.push({{nrow, ncol}, moves + 1});
-                    }
-
-                    nrow += dx[i];
-                    ncol += dy[i];
-                }
-            }
-        }
-
-        return -1;
+        // Same color, but different diagonal
+        return 2;
     }
 };
