@@ -568,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3790-smallest-all-ones-multiple](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3790-smallest-all-ones-multiple) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3871-count-commas-in-range-ii) |
@@ -831,6 +832,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3731-find-missing-elements) |
+| [3790-smallest-all-ones-multiple](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3790-smallest-all-ones-multiple) |
 | [3934-smallest-unique-subarray](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3934-smallest-unique-subarray) |
 ## Trie
 |  |
