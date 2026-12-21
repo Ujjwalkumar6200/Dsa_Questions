@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2568-minimum-impossible-or](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2568-minimum-impossible-or) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2682-find-the-losers-of-the-circular-game) |
 | [2747-count-zero-request-servers](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2747-count-zero-request-servers) |
@@ -903,6 +904,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1386-cinema-seat-allocation) |
 | [1617-count-subtrees-with-max-distance-between-cities](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1617-count-subtrees-with-max-distance-between-cities) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2506-count-pairs-of-similar-strings) |
+| [2568-minimum-impossible-or](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2568-minimum-impossible-or) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
@@ -1331,4 +1333,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [2568-minimum-impossible-or](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2568-minimum-impossible-or) |
 <!---LeetCode Topics End-->
