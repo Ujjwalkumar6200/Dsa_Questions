@@ -717,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3800-minimum-cost-to-make-two-binary-strings-equal](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3800-minimum-cost-to-make-two-binary-strings-equal) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -763,6 +764,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3800-minimum-cost-to-make-two-binary-strings-equal](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3800-minimum-cost-to-make-two-binary-strings-equal) |
 ## Prefix Sum
 |  |
 | ------- |
