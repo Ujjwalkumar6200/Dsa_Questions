@@ -522,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3310-remove-methods-from-project](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Math
 |  |
 | ------- |
@@ -1007,6 +1008,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -1041,6 +1043,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Enumeration
 |  |
 | ------- |
