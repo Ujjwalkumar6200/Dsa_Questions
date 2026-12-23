@@ -8,13 +8,10 @@ public:
         int left = helper(root->left);
         int right = helper(root->right);
 
-        int maxi = max(root->val, max(left, right));
-
-        if(root->val >= maxi) {
+        if(root->val >= left && root->val >= right)
             ans++;
-        }
 
-        return maxi;
+        return max(root->val, max(left, right));
     }
 
     int countDominantNodes(TreeNode* root) {
