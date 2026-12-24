@@ -535,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0070-climbing-stairs) |
 | [0273-integer-to-english-words](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1363,6 +1364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0319-bulb-switcher) |
 | [2568-minimum-impossible-or](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2568-minimum-impossible-or) |
 ## Dijkstra's Algorithm
 |  |
