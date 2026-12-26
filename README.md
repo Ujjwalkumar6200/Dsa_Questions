@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2301-match-substring-after-replacement) |
 | [2326-spiral-matrix-iv](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2326-spiral-matrix-iv) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -713,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2301-match-substring-after-replacement](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2301-match-substring-after-replacement) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2409-count-days-spent-together](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2506-count-pairs-of-similar-strings) |
@@ -794,6 +796,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1872-stone-game-viii) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2256-minimum-average-difference](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2256-minimum-average-difference) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [3026-maximum-good-subarray-sum](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3026-maximum-good-subarray-sum) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3364-minimum-positive-sum-subarray) |
