@@ -1,32 +1,25 @@
 class Solution {
 public:
-    int countPairs(vector<int>& arr) {
-        int mod = 1e9+7;
-        unordered_map<int,int> mp;
-        vector<int> v;
-        int num = 1,ans = 0,n = arr.size();
-        v.push_back(1);
+    int countPairs(vector<int>& deliciousness) {
+        const int MOD = 1e9 + 7;
 
-        for(int i = 0;i<=21;i++)
-        {
-            num<<=1;
-            v.push_back(num);
+        unordered_map<int, int> mp;
+        long long ans = 0;
+
+        for(int x : deliciousness) {
+
+            for(int p = 1; p <= (1 << 22); p *= 2) {
+
+                int complement = p - x;
+
+                if(mp.count(complement)) {
+                    ans = (ans + mp[complement]) % MOD;
+                }
+            }
+
+            mp[x]++;
         }
-        
-        for(int i = 0;i<arr.size();i++)
-        mp[arr[i]]++;
-        
-        for(int i = 0;i<n;i++)
-        {
-             mp[arr[i]]--;
-             if(mp[arr[i]]==0)
-             mp.erase(arr[i]);
-             for(int j = 0;j<v.size();j++)
-             {
-                 if(mp.find(v[j]-arr[i])!=mp.end())
-                 ans = (ans+mp[v[j]-arr[i]])%mod;    
-             }
-        }
+
         return ans;
     }
 };
