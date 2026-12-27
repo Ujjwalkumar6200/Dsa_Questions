@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2568-minimum-impossible-or](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2568-minimum-impossible-or) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2682-find-the-losers-of-the-circular-game) |
+| [2717-semi-ordered-permutation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2717-semi-ordered-permutation) |
 | [2747-count-zero-request-servers](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2747-count-zero-request-servers) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2761-prime-pairs-with-target-sum](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2761-prime-pairs-with-target-sum) |
@@ -1163,6 +1164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2326-spiral-matrix-iv](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2326-spiral-matrix-iv) |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2682-find-the-losers-of-the-circular-game) |
+| [2717-semi-ordered-permutation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2717-semi-ordered-permutation) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3242-design-neighbor-sum-service](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3242-design-neighbor-sum-service) |
