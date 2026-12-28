@@ -7,8 +7,7 @@ public:
         for(auto& it : mpp){
             s.insert(it.second);
         }
-        if(s.size()==mpp.size()) return true;
-        return false;
+        return s.size() == mpp.size();
 
     }
 };
