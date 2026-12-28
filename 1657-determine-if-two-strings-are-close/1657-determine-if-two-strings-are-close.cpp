@@ -8,21 +8,19 @@ public:
         for(char ch : word1) mp1[ch]++;
         for(char ch : word2) mp2[ch]++;
 
+        unordered_map<int, int> freq;
+
         for(auto it : mp1) {
-            if(mp2.find(it.first) == mp2.end()) {
-                return false;
-            }
+            if(mp2.find(it.first) == mp2.end()) return false;
+
+            freq[it.second]++;
+            freq[mp2[it.first]]--;
         }
 
+        for(auto it : freq) {
+            if(it.second != 0) return false;
+        }
 
-        vector<int> freq1, freq2;
-
-        for(auto it : mp1) freq1.push_back(it.second);
-        for(auto it : mp2) freq2.push_back(it.second);
-
-        sort(freq1.begin(), freq1.end());
-        sort(freq2.begin(), freq2.end());
-
-        return freq1 == freq2;
+        return true;
     }
 };
