@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1140-stone-game-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1202-smallest-string-with-swaps) |
+| [1207-unique-number-of-occurrences](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1207-unique-number-of-occurrences) |
 | [1219-path-with-maximum-gold](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1219-path-with-maximum-gold) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1254-number-of-closed-islands](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1254-number-of-closed-islands) |
@@ -856,6 +857,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1202-smallest-string-with-swaps](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1202-smallest-string-with-swaps) |
+| [1207-unique-number-of-occurrences](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1207-unique-number-of-occurrences) |
 | [1331-rank-transform-of-an-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1331-rank-transform-of-an-array) |
 | [1386-cinema-seat-allocation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
