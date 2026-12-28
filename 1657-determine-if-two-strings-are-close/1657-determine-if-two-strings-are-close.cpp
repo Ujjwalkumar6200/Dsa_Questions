@@ -3,24 +3,23 @@ public:
     bool closeStrings(string word1, string word2) {
         if(word1.size() != word2.size()) return false;
 
-        unordered_map<char, int> mp1, mp2;
+        vector<int> freq1(26, 0), freq2(26, 0);
 
-        for(char ch : word1) mp1[ch]++;
-        for(char ch : word2) mp2[ch]++;
+        for(char ch : word1) freq1[ch - 'a']++;
+        for(char ch : word2) freq2[ch - 'a']++;
 
-        unordered_map<int, int> freq;
+        vector<int> count1, count2;
 
-        for(auto it : mp1) {
-            if(mp2.find(it.first) == mp2.end()) return false;
+        for(int i = 0; i < 26; i++) {
+            if((freq1[i] == 0) != (freq2[i] == 0)) return false;
 
-            freq[it.second]++;
-            freq[mp2[it.first]]--;
+            if(freq1[i] > 0) count1.push_back(freq1[i]);
+            if(freq2[i] > 0) count2.push_back(freq2[i]);
         }
 
-        for(auto it : freq) {
-            if(it.second != 0) return false;
-        }
+        sort(count1.begin(), count1.end());
+        sort(count2.begin(), count2.end());
 
-        return true;
+        return count1 == count2;
     }
 };
