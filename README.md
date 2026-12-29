@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1732-find-the-highest-altitude) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1835-find-xor-sum-of-all-pairs-bitwise-and) |
 | [1872-stone-game-viii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1882-process-tasks-using-servers) |
 | [1920-build-array-from-permutation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1920-build-array-from-permutation) |
@@ -585,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1835-find-xor-sum-of-all-pairs-bitwise-and) |
 | [1872-stone-game-viii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -995,6 +997,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0996-number-of-squareful-arrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0996-number-of-squareful-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1386-cinema-seat-allocation) |
 | [1617-count-subtrees-with-max-distance-between-cities](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1617-count-subtrees-with-max-distance-between-cities) |
+| [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1835-find-xor-sum-of-all-pairs-bitwise-and) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2568-minimum-impossible-or](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2568-minimum-impossible-or) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2572-count-the-number-of-square-free-subsets) |
