@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2301-match-substring-after-replacement) |
 | [2326-spiral-matrix-iv](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2326-spiral-matrix-iv) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2352-equal-row-and-column-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2352-equal-row-and-column-pairs) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2506-count-pairs-of-similar-strings) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2326-spiral-matrix-iv](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2326-spiral-matrix-iv) |
+| [2352-equal-row-and-column-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2352-equal-row-and-column-pairs) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3142-check-if-grid-satisfies-conditions) |
 | [3242-design-neighbor-sum-service](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3242-design-neighbor-sum-service) |
@@ -877,6 +879,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2301-match-substring-after-replacement) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2336-smallest-number-in-infinite-set) |
+| [2352-equal-row-and-column-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2352-equal-row-and-column-pairs) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2682-find-the-losers-of-the-circular-game) |
@@ -1200,6 +1203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2326-spiral-matrix-iv](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2326-spiral-matrix-iv) |
+| [2352-equal-row-and-column-pairs](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2352-equal-row-and-column-pairs) |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2682-find-the-losers-of-the-circular-game) |
 | [2717-semi-ordered-permutation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2717-semi-ordered-permutation) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
