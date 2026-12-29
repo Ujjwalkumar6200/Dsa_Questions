@@ -714,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0647-palindromic-substrings) |
+| [0649-dota2-senate](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0856-score-of-parentheses) |
 | [0880-decoded-string-at-index](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0880-decoded-string-at-index) |
@@ -788,6 +789,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0605-can-place-flowers) |
 | [0624-maximum-distance-in-arrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0624-maximum-distance-in-arrays) |
+| [0649-dota2-senate](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0846-hand-of-straights](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0846-hand-of-straights) |
@@ -1301,6 +1303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0933-number-of-recent-calls) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
