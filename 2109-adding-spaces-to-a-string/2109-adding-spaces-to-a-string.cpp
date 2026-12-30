@@ -2,22 +2,17 @@ class Solution {
 public:
     string addSpaces(string s, vector<int>& spaces) {
         string st = "";
-        int n = spaces.size();
         int j = 0;
-        int i =0;
 
-        while(j<n){
-            while(i < spaces[j]){
-             st+=s[i];
-             i++;
-            }
-                st+=" ";
+        for(int i = 0; i < s.length(); i++) {
+            if(j < spaces.size() && i == spaces[j]) {
+                st.push_back(' ');
                 j++;
+            }
+
+            st.push_back(s[i]);
         }
-        while(i<s.length()) {
-            st+=s[i];
-            i++;
-        }
+
         return st;
     }
 };
