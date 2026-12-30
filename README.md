@@ -461,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1301-number-of-paths-with-max-score) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1406-stone-game-iii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1406-stone-game-iii) |
 | [1463-cherry-pickup-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1463-cherry-pickup-ii) |
@@ -547,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1267-count-servers-that-communicate) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1600-throne-inheritance](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1600-throne-inheritance) |
@@ -1091,6 +1093,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0872-leaf-similar-trees](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0872-leaf-similar-trees) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [1145-binary-tree-coloring-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1145-binary-tree-coloring-game) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1132,6 +1135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0872-leaf-similar-trees](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0872-leaf-similar-trees) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [1145-binary-tree-coloring-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1145-binary-tree-coloring-game) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1358,6 +1362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0337-house-robber-iii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0337-house-robber-iii) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Bitmask
 |  |
 | ------- |
