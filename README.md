@@ -477,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1617-count-subtrees-with-max-distance-between-cities](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1617-count-subtrees-with-max-distance-between-cities) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1745-palindrome-partitioning-iv](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1745-palindrome-partitioning-iv) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1872-stone-game-viii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1872-stone-game-viii) |
 | [2008-maximum-earnings-from-taxi](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2008-maximum-earnings-from-taxi) |
@@ -755,6 +756,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1598-crawler-log-folder](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1657-determine-if-two-strings-are-close) |
+| [1745-palindrome-partitioning-iv](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1745-palindrome-partitioning-iv) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1927-sum-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
