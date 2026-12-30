@@ -1,37 +1,37 @@
 class Solution {
 public:
-    int dfs(TreeNode* root, long long currentSum, int targetSum,
-            unordered_map<long long, int>& mp) {
+    int dfs(TreeNode* root, long long currsum, int targetSum,
+            unordered_map<long long, int>& mpp) {
 
-        if(root == NULL) return 0;
-
-        currentSum += root->val;
+        if(root == nullptr) return 0;
 
         int cnt = 0;
 
-        if(currentSum == targetSum) {
+        currsum += root->val;
+
+        if(currsum == targetSum) {
             cnt++;
         }
 
-        long long remaining = currentSum - targetSum;
+        long long rem = currsum - targetSum;
 
-        if(mp.find(remaining) != mp.end()) {
-            cnt += mp[remaining];
+        if(mpp.find(rem) != mpp.end()) {
+            cnt += mpp[rem];
         }
 
-        mp[currentSum]++;
+        mpp[currsum]++;
 
-        cnt += dfs(root->left, currentSum, targetSum, mp);
-        cnt += dfs(root->right, currentSum, targetSum, mp);
+        cnt += dfs(root->left, currsum, targetSum, mpp);
+        cnt += dfs(root->right, currsum, targetSum, mpp);
 
-        mp[currentSum]--;
+        mpp[currsum]--;
 
         return cnt;
     }
 
     int pathSum(TreeNode* root, int targetSum) {
-        unordered_map<long long, int> mp;
+        unordered_map<long long, int> mpp;
 
-        return dfs(root, 0, targetSum, mp);
+        return dfs(root, 0, targetSum, mpp);
     }
 };
