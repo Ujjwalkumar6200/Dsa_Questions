@@ -538,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0872-leaf-similar-trees) |
 | [1020-number-of-enclaves](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1020-number-of-enclaves) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [1145-binary-tree-coloring-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1145-binary-tree-coloring-game) |
@@ -1085,6 +1086,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0872-leaf-similar-trees) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [1145-binary-tree-coloring-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1145-binary-tree-coloring-game) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -1124,6 +1126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0872-leaf-similar-trees) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [1145-binary-tree-coloring-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1145-binary-tree-coloring-game) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
