@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0735-asteroid-collision) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0821-shortest-distance-to-a-character](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0835-image-overlap](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0835-image-overlap) |
 | [0846-hand-of-straights](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0846-hand-of-straights) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0864-shortest-path-to-get-all-keys) |
@@ -730,6 +731,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0647-palindromic-substrings) |
 | [0649-dota2-senate](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0678-valid-parenthesis-string) |
+| [0821-shortest-distance-to-a-character](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0856-score-of-parentheses](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0856-score-of-parentheses) |
 | [0880-decoded-string-at-index](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0880-decoded-string-at-index) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -988,6 +990,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0455-assign-cookies) |
 | [0647-palindromic-substrings](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0647-palindromic-substrings) |
+| [0821-shortest-distance-to-a-character](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0881-boats-to-save-people](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0881-boats-to-save-people) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1537-get-the-maximum-score](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1537-get-the-maximum-score) |
