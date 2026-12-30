@@ -1,18 +1,30 @@
 class Solution {
 public:
     vector<int> shortestToChar(string s, char c) {
-        vector<int> ans;
-        vector<int> ind;
-        for(int i =0;i<s.length();i++){
-            if(s[i]==c) ind.push_back(i);
-        }
-        
-        for(int i =0;i<s.length();i++){
-            int mini = INT_MAX;
-            for(int j =0;j<ind.size();j++){
-                mini = min(mini,abs(ind[j]-i));
+        int n = s.length();
+        vector<int> ans(n, INT_MAX);
+
+        int prev = -n;
+
+
+        for(int i = 0; i < n; i++) {
+            if(s[i] == c) {
+                prev = i;
             }
-            ans.push_back(mini);
-        } return ans;
+
+            ans[i] = i - prev;
+        }
+
+        prev = 2 * n;
+
+        for(int i = n - 1; i >= 0; i--) {
+            if(s[i] == c) {
+                prev = i;
+            }
+
+            ans[i] = min(ans[i], prev - i);
+        }
+
+        return ans;
     }
 };
