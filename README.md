@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1711-count-good-meals](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1711-count-good-meals) |
 | [1732-find-the-highest-altitude](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1732-find-the-highest-altitude) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1835-find-xor-sum-of-all-pairs-bitwise-and) |
 | [1872-stone-game-viii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1872-stone-game-viii) |
@@ -834,6 +835,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1537-get-the-maximum-score](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1537-get-the-maximum-score) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1710-maximum-units-on-a-truck](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1710-maximum-units-on-a-truck) |
+| [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1927-sum-game](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
