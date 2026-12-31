@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros) |
+| [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -498,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2572-count-the-number-of-square-free-subsets](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
