@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1301-number-of-paths-with-max-score) |
 | [1330-reverse-subarray-to-maximize-array-value](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1330-reverse-subarray-to-maximize-array-value) |
 | [1331-rank-transform-of-an-array](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1331-rank-transform-of-an-array) |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1383-maximum-performance-of-a-team](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1383-maximum-performance-of-a-team) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1267-count-servers-that-communicate) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1301-number-of-paths-with-max-score](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1301-number-of-paths-with-max-score) |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
 | [1463-cherry-pickup-ii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1631-path-with-minimum-effort) |
 | [1992-find-all-groups-of-farmland](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1992-find-all-groups-of-farmland) |
@@ -475,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1301-number-of-paths-with-max-score) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1406-stone-game-iii](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1406-stone-game-iii) |
@@ -1038,6 +1041,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0996-number-of-squareful-arrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0996-number-of-squareful-arrays) |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
 | [1386-cinema-seat-allocation](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1386-cinema-seat-allocation) |
 | [1617-count-subtrees-with-max-distance-between-cities](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1617-count-subtrees-with-max-distance-between-cities) |
 | [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1835-find-xor-sum-of-all-pairs-bitwise-and) |
@@ -1403,6 +1407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0996-number-of-squareful-arrays](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0996-number-of-squareful-arrays) |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
 | [1617-count-subtrees-with-max-distance-between-cities](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1617-count-subtrees-with-max-distance-between-cities) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -1535,4 +1540,44 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/0278-first-bad-version) |
+## Maximum Flow
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## Maximum Matching
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## Bipartite Graph
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## Edmonds–Karp Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## MPM Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## Push-Relabel Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## Minimum Cut
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## Matching (Graph)
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## Flow Network
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
+## Dinic's Algorithm
+|  |
+| ------- |
+| [1349-maximum-students-taking-exam](https://github.com/Ujjwalkumar6200/Dsa_Questions/tree/master/1349-maximum-students-taking-exam) |
 <!---LeetCode Topics End-->
